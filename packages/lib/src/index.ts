@@ -17,6 +17,7 @@ export {
   parseSelections,
   unparseSelections,
 } from "#src/selections.js"
+export * from "#src/seo.js"
 export * from "#src/time.js"
 export * from "#src/types.js"
 export * from "#src/utils.js"
